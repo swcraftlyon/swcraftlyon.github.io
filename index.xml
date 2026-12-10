@@ -6,7 +6,16 @@
     <description>Recent content on Compte-rendus des software crafters de Lyon</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>fr-FR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:15:00 +0100</lastBuildDate><atom:link href="https://swcraftlyon.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 09 Dec 2026 19:00:00 +0100</lastBuildDate><atom:link href="https://swcraftlyon.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Coding Dojo du Soir Mercedi 9 Decembre 2026</title>
+      <link>https://swcraftlyon.github.io/posts/2026-12-09-coding-dojo-soir/</link>
+      <pubDate>Wed, 09 Dec 2026 19:00:00 +0100</pubDate>
+      
+      <guid>https://swcraftlyon.github.io/posts/2026-12-09-coding-dojo-soir/</guid>
+      <description>Sujet : Tennis refactoring kata Guild Format : Mob Langage : TypeScript Nombre de participants : 6 Déroulement Nous avons fait un mob.</description>
+    </item>
+    
     <item>
       <title>Coding dojo du midi : Mars Rover</title>
       <link>https://swcraftlyon.github.io/posts/2026-12-01-coding-dojo-midi/</link>
